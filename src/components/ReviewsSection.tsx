@@ -1,14 +1,16 @@
 import { getApprovedReviews } from "@/lib/db/reviews";
+import { SEED_REVIEWS } from "@/lib/data/seedReviews";
 import ReviewCards from "./ReviewCards";
 import ReviewSubmitForm from "./ReviewSubmitForm";
 
 export default async function ReviewsSection() {
   // A database hiccup (or missing config during build) shouldn't 500 the
-  // whole homepage — degrade to the honest placeholder cards instead.
-  const reviews = await getApprovedReviews().catch((err) => {
-    console.error("[ReviewsSection] Failed to load reviews, showing placeholders:", err);
+  // whole homepage — fall back to the real seed reviews instead.
+  const dbReviews = await getApprovedReviews().catch((err) => {
+    console.error("[ReviewsSection] Failed to load reviews from DB, showing seed reviews only:", err);
     return [];
   });
+  const reviews = [...SEED_REVIEWS, ...dbReviews];
 
   return (
     <section className="bg-ink-soft py-20 text-paper md:py-28">
