@@ -39,6 +39,7 @@ export default function QuoteBuilder({ initial, onClose }: Props) {
   const [details, setDetails] = useState<CustomerDetails>(EMPTY_DETAILS);
   const [urgency, setUrgency] = useState<UrgencyValue>(initial?.sameDay ? "today" : "flexible");
   const [photos, setPhotos] = useState<UploadedPhoto[]>([]);
+  const [agreedToTerms, setAgreedToTerms] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [submitted, setSubmitted] = useState(false);
@@ -69,11 +70,16 @@ export default function QuoteBuilder({ initial, onClose }: Props) {
         details.lastName.trim() &&
         details.phone.trim() &&
         details.email.trim() &&
-        details.address.trim(),
+        details.address.trim() &&
+        agreedToTerms,
     );
   }
 
   async function handleSubmit() {
+    if (!agreedToTerms) {
+      setSubmitError("Please agree to the Customer Agreement before submitting.");
+      return;
+    }
     if (!canSubmit()) {
       setSubmitError("Please fill in your name, phone, email and address.");
       return;
@@ -198,6 +204,8 @@ export default function QuoteBuilder({ initial, onClose }: Props) {
                 onUrgencyChange={setUrgency}
                 photos={photos}
                 onPhotosChange={setPhotos}
+                agreedToTerms={agreedToTerms}
+                onAgreedToTermsChange={setAgreedToTerms}
               />
             )}
         </motion.div>

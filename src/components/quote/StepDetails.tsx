@@ -1,4 +1,5 @@
 import type { ChangeEvent } from "react";
+import Link from "next/link";
 import PhotoUploader, { type UploadedPhoto } from "./PhotoUploader";
 
 export type UrgencyValue = "today" | "tomorrow" | "few-days" | "this-week" | "flexible";
@@ -29,6 +30,8 @@ type Props = {
   onUrgencyChange: (value: UrgencyValue) => void;
   photos: UploadedPhoto[];
   onPhotosChange: (photos: UploadedPhoto[]) => void;
+  agreedToTerms: boolean;
+  onAgreedToTermsChange: (agreed: boolean) => void;
 };
 
 function field(
@@ -50,6 +53,8 @@ export default function StepDetails({
   onUrgencyChange,
   photos,
   onPhotosChange,
+  agreedToTerms,
+  onAgreedToTermsChange,
 }: Props) {
   return (
     <div>
@@ -177,6 +182,28 @@ export default function StepDetails({
           />
         </div>
       </div>
+
+      <label className="mt-6 flex items-start gap-3 text-sm text-ink/70">
+        <input
+          type="checkbox"
+          required
+          checked={agreedToTerms}
+          onChange={(e) => onAgreedToTermsChange(e.target.checked)}
+          className="focus-ring mt-0.5 h-4 w-4 shrink-0 rounded border-ink/30 text-accent-dark"
+        />
+        <span>
+          I have read and agree to the{" "}
+          <Link
+            href="/customer-agreement"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="focus-ring font-semibold text-ink underline hover:text-accent-dark"
+          >
+            Customer Agreement
+          </Link>
+          .
+        </span>
+      </label>
     </div>
   );
 }

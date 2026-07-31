@@ -61,8 +61,13 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="container-page mt-12 border-t border-white/10 pt-6 text-xs text-paper/40">
-        © {new Date().getFullYear()} {BUSINESS.name}. {BUSINESS.serviceAreaShort}.
+      <div className="container-page mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-6 text-xs text-paper/40">
+        <p>
+          © {new Date().getFullYear()} {BUSINESS.name}. {BUSINESS.serviceAreaShort}.
+        </p>
+        <Link href="/customer-agreement" className="focus-ring hover:text-paper/70">
+          Customer Agreement
+        </Link>
       </div>
     </footer>
   );
