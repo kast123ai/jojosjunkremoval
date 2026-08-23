@@ -46,7 +46,7 @@ export default function TrustStats() {
         <div className="mt-14 grid grid-cols-2 gap-6 rounded-3xl bg-ink px-6 py-10 text-paper sm:grid-cols-4 md:px-12">
           {[
             { value: ALL_SERVICE_CITIES.length, suffix: "", label: "Communities Served" },
-            { value: 199, prefix: "$", label: "Starting Price" },
+            { value: 99, prefix: "$", label: "Starting Price" },
             { value: 100, suffix: "%", label: "Locally Owned" },
             { value: 2, suffix: " min", label: "To a Free Quote" },
           ].map((stat) => (

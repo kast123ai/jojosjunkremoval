@@ -68,9 +68,9 @@ export default function Hero() {
 
           <div className="mt-6 inline-flex items-center gap-2 rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
             <span className="text-xs font-semibold uppercase tracking-wide text-paper/60">
-              Junk removal starting at
+              Junk removal
             </span>
-            <span className="font-display text-xl font-bold text-paper">$199</span>
+            <span className="font-display text-xl font-bold text-paper">Just $99</span>
           </div>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -146,8 +146,8 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.7 }}
             className="animate-float-slow-delayed absolute -bottom-6 -right-4 rounded-2xl bg-accent px-5 py-3 text-ink shadow-xl"
           >
-            <p className="text-xs font-bold uppercase tracking-wide opacity-70">Starting at</p>
-            <p className="font-hero text-2xl leading-none">$199</p>
+            <p className="text-xs font-bold uppercase tracking-wide opacity-70">Just</p>
+            <p className="font-hero text-2xl leading-none">$99</p>
           </motion.div>
         </motion.div>
       </div>

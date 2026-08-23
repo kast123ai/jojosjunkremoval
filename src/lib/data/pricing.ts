@@ -10,7 +10,7 @@ export const PRICING_TIERS: PricingTier[] = [
   {
     id: "minimum",
     name: "Minimum Load",
-    price: 199,
+    price: 99,
     blurb: "A few items — a couch, a mattress, a handful of boxes.",
     fillLevel: 0.15,
   },
