@@ -25,7 +25,7 @@ export async function generateMetadata({
   const title = `${service.keywordFocus} in Georgetown, Halton Hills & Beyond`;
   return {
     title,
-    description: `${service.shortDescription} ${BUSINESS.serviceAreaShort}. Just $99 — get a free quote in minutes.`,
+    description: `${service.shortDescription} ${BUSINESS.serviceAreaShort}. Just $149 — get a free quote in minutes.`,
     alternates: { canonical: `${siteUrl}/services/${service.slug}` },
   };
 }
@@ -62,7 +62,7 @@ export default async function ServicePage({
           <h1 className="mt-4 font-hero text-4xl tracking-wide sm:text-6xl">{service.name}</h1>
           <p className="mt-4 max-w-2xl text-paper/70">{service.longDescription}</p>
           <p className="mt-4 text-sm font-bold uppercase tracking-wide text-accent-light">
-            Just $99 &middot; {BUSINESS.serviceAreaShort}
+            Just $149 &middot; {BUSINESS.serviceAreaShort}
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <QuoteCtaButton options={{ serviceId: service.slug }}>Get a Free Quote</QuoteCtaButton>

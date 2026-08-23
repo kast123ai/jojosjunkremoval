@@ -19,7 +19,7 @@ export default function PricingSection() {
         >
           <p className="text-sm font-bold uppercase tracking-wide text-accent-dark">Pricing</p>
           <h2 className="mt-2 font-hero text-4xl tracking-wide sm:text-5xl">
-            Simple, upfront pricing &mdash; just $99.
+            Simple, upfront pricing &mdash; just $149.
           </h2>
           <p className="mt-3 text-ink/70">
             Pricing is based primarily on how much space your junk takes up in the truck.
@@ -82,7 +82,7 @@ export default function PricingSection() {
                 Single item or under 40 lbs?
               </p>
               <p className="mt-1 text-sm text-ink/60">
-                Request a custom quote &mdash; it may be less than our $99 minimum.
+                Request a custom quote &mdash; it may be less than our $149 minimum.
               </p>
             </div>
           </div>

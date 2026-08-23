@@ -4,11 +4,11 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: "How much does junk removal cost?",
     answer:
-      "Pricing starts at just $99 for a minimum load and scales up based on volume: Quarter Truck $299, Half Truck $399, Full Truck $599. Final pricing depends on volume, weight, material type, labour, accessibility and disposal requirements.",
+      "Pricing starts at just $149 for a minimum load and scales up based on volume: Quarter Truck $299, Half Truck $399, Full Truck $599. Final pricing depends on volume, weight, material type, labour, accessibility and disposal requirements.",
   },
   {
     question: "What's your minimum price?",
-    answer: "Our minimum load price is just $99.",
+    answer: "Our minimum load price is just $149.",
   },
   {
     question: "Do you offer same-day junk removal?",

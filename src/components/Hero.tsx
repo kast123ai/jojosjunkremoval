@@ -70,7 +70,7 @@ export default function Hero() {
             <span className="text-xs font-semibold uppercase tracking-wide text-paper/60">
               Junk removal
             </span>
-            <span className="font-display text-xl font-bold text-paper">Just $99</span>
+            <span className="font-display text-xl font-bold text-paper">Just $149</span>
           </div>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -147,7 +147,7 @@ export default function Hero() {
             className="animate-float-slow-delayed absolute -bottom-6 -right-4 rounded-2xl bg-accent px-5 py-3 text-ink shadow-xl"
           >
             <p className="text-xs font-bold uppercase tracking-wide opacity-70">Just</p>
-            <p className="font-hero text-2xl leading-none">$99</p>
+            <p className="font-hero text-2xl leading-none">$149</p>
           </motion.div>
         </motion.div>
       </div>

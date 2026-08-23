@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     template: "%s | Jojo's Junk Removal",
   },
   description:
-    "Professional junk removal starting at just $99 across Georgetown, Halton Hills, Milton, Oakville, Burlington, Brampton & Caledon. Same-day service available. Get a free quote in minutes.",
+    "Professional junk removal starting at just $149 across Georgetown, Halton Hills, Milton, Oakville, Burlington, Brampton & Caledon. Same-day service available. Get a free quote in minutes.",
   keywords: [
     "junk removal Georgetown",
     "junk removal Halton Hills",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Jojo's Junk Removal | Junk Removal Done Right",
     description:
-      "Professional junk removal starting at just $99 across Halton Region, Brampton & Caledon.",
+      "Professional junk removal starting at just $149 across Halton Region, Brampton & Caledon.",
     url: siteUrl,
     siteName: BUSINESS.name,
     locale: "en_CA",
@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Jojo's Junk Removal | Junk Removal Done Right",
     description:
-      "Professional junk removal starting at just $99 across Halton Region, Brampton & Caledon.",
+      "Professional junk removal starting at just $149 across Halton Region, Brampton & Caledon.",
   },
 };
 
@@ -86,7 +86,7 @@ function LocalBusinessSchema() {
       addressRegion: "ON",
       addressCountry: "CA",
     },
-    priceRange: "$99-$599",
+    priceRange: "$149-$599",
     url: siteUrl,
   };
 
